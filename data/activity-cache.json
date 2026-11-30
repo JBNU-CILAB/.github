@@ -1,6 +1,6 @@
 {
   "year": 2026,
-  "as_of": "2026-11-23",
+  "as_of": "2026-11-30",
   "members": [
     {
       "login": "kwonjeomsim",
@@ -90,7 +90,7 @@
       "login": "makachanm",
       "url": "https://github.com/makachanm",
       "commits": 121,
-      "pull_requests": 21,
+      "pull_requests": 22,
       "repos": [
         {
           "name_with_owner": "JBNU-CILAB/JCodeQuest",
@@ -102,7 +102,7 @@
           "name_with_owner": "Samsung/walrus",
           "url": "https://github.com/Samsung/walrus",
           "commits": 26,
-          "pull_requests": 20
+          "pull_requests": 21
         },
         {
           "name_with_owner": "JBNU-CILAB/WASMBench",
