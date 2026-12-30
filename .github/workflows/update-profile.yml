@@ -72,7 +72,9 @@ jobs:
       - name: Commit if changed
         run: |
           set -euo pipefail
-          TARGETS='profile/README.md data/activity-cache.json'
+          # data/ 는 통째로 봇이 쓴다 (활동 캐시 + 연도별 기록). 연도별 기록은 첫 해가
+          # 넘어가기 전까지 파일이 없으므로 경로를 하나씩 나열하면 git add 가 실패한다.
+          TARGETS='profile/README.md data'
           if [ -z "$(git status --porcelain -- $TARGETS)" ]; then
             echo 'Nothing changed; not committing.'
             exit 0
