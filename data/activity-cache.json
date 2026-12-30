@@ -1,18 +1,18 @@
 {
   "year": 2026,
-  "as_of": "2026-12-07",
+  "as_of": "2026-12-30",
   "members": [
     {
       "login": "kwonjeomsim",
       "url": "https://github.com/kwonjeomsim",
-      "commits": 22,
-      "pull_requests": 12,
+      "commits": 23,
+      "pull_requests": 14,
       "repos": [
         {
           "name_with_owner": "Samsung/walrus",
           "url": "https://github.com/Samsung/walrus",
-          "commits": 7,
-          "pull_requests": 7
+          "commits": 8,
+          "pull_requests": 9
         },
         {
           "name_with_owner": "JBNU-CILAB/WASMBench",
@@ -89,8 +89,8 @@
     {
       "login": "makachanm",
       "url": "https://github.com/makachanm",
-      "commits": 126,
-      "pull_requests": 22,
+      "commits": 131,
+      "pull_requests": 27,
       "repos": [
         {
           "name_with_owner": "JBNU-CILAB/JCodeQuest",
@@ -101,14 +101,14 @@
         {
           "name_with_owner": "Samsung/walrus",
           "url": "https://github.com/Samsung/walrus",
-          "commits": 27,
-          "pull_requests": 21
+          "commits": 31,
+          "pull_requests": 25
         },
         {
           "name_with_owner": "JBNU-CILAB/WASMBench",
           "url": "https://github.com/JBNU-CILAB/WASMBench",
-          "commits": 13,
-          "pull_requests": 1
+          "commits": 14,
+          "pull_requests": 2
         },
         {
           "name_with_owner": "JBNU-CILAB/WalrusMemVis",
@@ -119,8 +119,8 @@
       ]
     },
     {
-      "login": "hyraxbyerax",
-      "url": "https://github.com/hyraxbyerax",
+      "login": "bambooshoot01",
+      "url": "https://github.com/bambooshoot01",
       "commits": 8,
       "pull_requests": 11,
       "repos": [
@@ -135,13 +135,13 @@
     {
       "login": "Luca388",
       "url": "https://github.com/Luca388",
-      "commits": 9,
+      "commits": 10,
       "pull_requests": 10,
       "repos": [
         {
           "name_with_owner": "Samsung/walrus",
           "url": "https://github.com/Samsung/walrus",
-          "commits": 9,
+          "commits": 10,
           "pull_requests": 10
         }
       ]

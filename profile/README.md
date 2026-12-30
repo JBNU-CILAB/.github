@@ -52,8 +52,8 @@ engines, find the bottlenecks, and upstream the fixes.
 | [@M-SE0K](https://github.com/M-SE0K) | [`JBNU-CILAB/JCodeQuest`](https://github.com/JBNU-CILAB/JCodeQuest), [`JBNU-CILAB/escargot-review-bot`](https://github.com/JBNU-CILAB/escargot-review-bot), [`Samsung/walrus`](https://github.com/Samsung/walrus) |
 | [@comts224](https://github.com/comts224) | [`JBNU-CILAB/JCodeQuest`](https://github.com/JBNU-CILAB/JCodeQuest) |
 | [@makachanm](https://github.com/makachanm) | [`JBNU-CILAB/JCodeQuest`](https://github.com/JBNU-CILAB/JCodeQuest), [`Samsung/walrus`](https://github.com/Samsung/walrus), [`JBNU-CILAB/WASMBench`](https://github.com/JBNU-CILAB/WASMBench), [`JBNU-CILAB/WalrusMemVis`](https://github.com/JBNU-CILAB/WalrusMemVis) |
-| [@hyraxbyerax](https://github.com/hyraxbyerax) | [`Samsung/walrus`](https://github.com/Samsung/walrus) |
+| [@bambooshoot01](https://github.com/bambooshoot01) | [`Samsung/walrus`](https://github.com/Samsung/walrus) |
 | [@Luca388](https://github.com/Luca388) | [`Samsung/walrus`](https://github.com/Samsung/walrus) |
 
-In 2026 the lab made **269** commits and **65** pull requests across **9** public repositories.
+In 2026 the lab made **276** commits and **72** pull requests across **9** public repositories.
 <!-- AUTO:ACTIVITY:END -->
